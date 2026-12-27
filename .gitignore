@@ -1,0 +1,4 @@
+/target/
+/.logpulse-idx/
+/sample-data/
+Cargo.lock
